@@ -89,7 +89,7 @@ require (
 )
 
 require (
-	filippo.io/age v1.3.2
+	filippo.io/age v1.4.0
 	github.com/mahmoudahmed3132/Doppel/sdk/go v0.0.0
 	github.com/oschwald/maxminddb-golang/v2 v2.9.0
 	github.com/sigstore/sigstore-go v1.4.0
